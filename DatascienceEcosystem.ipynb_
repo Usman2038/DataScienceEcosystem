@@ -1,0 +1,160 @@
+{
+ "cells": [
+  {
+   "cell_type": "markdown",
+   "id": "115b9917-9765-47d0-a1e2-764715703c2d",
+   "metadata": {},
+   "source": [
+    "Data science Tools and ecosystem"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "035600b3-3b6f-41d7-9b89-0e91c9ab9fd7",
+   "metadata": {},
+   "source": [
+    "in this notebook,Data science Tools and Ecosystem summarized."
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "ac3ba9f8-66ce-4275-bb05-e65fa643cda0",
+   "metadata": {},
+   "source": [
+    "Some of the popular languages tgat Data science used:\n",
+    "1:Python \n",
+    "2:R\n",
+    "3:SQL\n",
+    "4:julia\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "17be0e70-69e6-49d6-a32f-39198f8e292b",
+   "metadata": {},
+   "source": [
+    "some of the commonly used libraries used by Data scientist include:\n",
+    "1:Numpy\n",
+    "2:Matplotlib\n",
+    "3:SCiKit-learn\n",
+    "4:TensorFlow"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "53718398-c4b1-4624-9637-acc846a5bde4",
+   "metadata": {},
+   "source": [
+    "| Data Science Tools |\n",
+    "|------------------|\n",
+    "| Jupyter Notebook |\n",
+    "| RStudio          |\n",
+    "| VS Code          |\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "7cf57468-c254-4fab-b2f4-f0f3ea0a0d2f",
+   "metadata": {},
+   "source": [
+    "### Below are a few examples of evaluating arithmetic expressions in Python.\n"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 1,
+   "id": "970362d4-f647-487a-a839-01e0cb97af6c",
+   "metadata": {},
+   "outputs": [
+    {
+     "data": {
+      "text/plain": [
+       "17"
+      ]
+     },
+     "execution_count": 1,
+     "metadata": {},
+     "output_type": "execute_result"
+    }
+   ],
+   "source": [
+    "# Multiply 3 and 4, then add 5\n",
+    "(3 * 4) + 5\n"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 2,
+   "id": "ae6a95aa-6d37-42cd-b540-6a448e1c56d7",
+   "metadata": {},
+   "outputs": [
+    {
+     "data": {
+      "text/plain": [
+       "3.3333333333333335"
+      ]
+     },
+     "execution_count": 2,
+     "metadata": {},
+     "output_type": "execute_result"
+    }
+   ],
+   "source": [
+    "# Convert 200 minutes to hours\n",
+    "200 / 60\n",
+    "\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "b4e71bf2-70a8-43b1-b9a3-dae49c72d3ac",
+   "metadata": {},
+   "source": [
+    "**Objectives:**\n",
+    "- List popular languages for Data Science\n",
+    "- List commonly used libraries\n",
+    "- Do basic arithmetic in Python\n",
+    "- Convert minutes to hours\n",
+    "- Present data in tables\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "196a7044-176a-47a1-a830-bc5eb47ac466",
+   "metadata": {},
+   "source": [
+    "## Author\n",
+    "Muhammad Usman\n"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "07af8480-1162-40cd-bfd2-e7ed44ac9e6d",
+   "metadata": {},
+   "outputs": [],
+   "source": []
+  }
+ ],
+ "metadata": {
+  "kernelspec": {
+   "display_name": "Python 3 (ipykernel)",
+   "language": "python",
+   "name": "python3"
+  },
+  "language_info": {
+   "codemirror_mode": {
+    "name": "ipython",
+    "version": 3
+   },
+   "file_extension": ".py",
+   "mimetype": "text/x-python",
+   "name": "python",
+   "nbconvert_exporter": "python",
+   "pygments_lexer": "ipython3",
+   "version": "3.12.8"
+  }
+ },
+ "nbformat": 4,
+ "nbformat_minor": 5
+}
